@@ -17,7 +17,7 @@ module tt_um_deco7seg (
 );
 
   // All output pins must be assigned. If not used, assign to 0.
-    reg [6:0] seg:
+    reg [6:0] seg;
     always @(*) 
         begin
             case (ui_in[3:0])
@@ -41,6 +41,6 @@ module tt_um_deco7seg (
     
             
   // List all unused inputs to prevent warnings
-    wire _unused = &{ena, clk, rst_n, ui_in[7:4].uio_in};
+    wire _unused = &{ena, clk, rst_n, ui_in[7:4],uio_in};
 
 endmodule
