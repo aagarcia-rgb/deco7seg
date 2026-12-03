@@ -9,12 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Take the input values (4 bits) and then it changed into a 7 segment display. 
 
 ## How to test
 
-Explain how to use your project
+An connector is pluged in the port of 4 positions ui_in[3:0] and a display of 7 segment
+
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+DIP switch
