@@ -24,7 +24,7 @@ module tt_um_deco7seg (
                 4'd0: seg=7'b0111111;
                 4'd1: seg=7'b0000110;
                 4'd2: seg=7'b1011011;
-                4'd3: seg=7'b0100111;
+                4'd3: seg=7'b1001111;
                 4'd4: seg=7'b1100110;
                 4'd5: seg=7'b1101101;
                 4'd6: seg=7'b1111101;
@@ -36,7 +36,7 @@ module tt_um_deco7seg (
         end
     assign uo_out[6:0] = seg;
     assign uo_out[7]= 1'b0;
-    assign iuo_out = 8'b0;
+    assign uio_out = 8'b0;
     assign uio_oe = 8'b0;
     
             
